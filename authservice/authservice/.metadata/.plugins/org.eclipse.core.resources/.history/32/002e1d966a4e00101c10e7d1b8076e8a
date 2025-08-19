@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="747eb82a-6276-40c0-8120-3f185ed7410c" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CoverageOptionsProvider">
+    <option name="myAddOrReplace" value="0" />
+  </component>
+  <component name="ExportToHTMLSettings">
+    <option name="OPEN_IN_BROWSER" value="true" />
+    <option name="OUTPUT_DIRECTORY" value="C:\Users\LENOVO\Downloads" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Exception" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2tiFnshtyBvpRJgxCg7eGZen7Hu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AuthserviceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RegisterServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SearchServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WishListApplication (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.WishListApplication.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AdminControllerTest.deleteAll.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AdminControllerTest.executor&quot;: &quot;Coverage&quot;,
+    &quot;JUnit.AdminControllerTest.getUserById_WhenUserExists_ReturnsUser.executor&quot;: &quot;Coverage&quot;,
+    &quot;JUnit.AuthControllerTest.executor&quot;: &quot;Coverage&quot;,
+    &quot;JUnit.AuthControllerTest.logout.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.AuthserviceApplicationTests.executor&quot;: &quot;Coverage&quot;,
+    &quot;JUnit.ConsumerControllerTest.executor&quot;: &quot;Coverage&quot;,
+    &quot;JUnit.ConsumerControllerTest.getCurrentUser_Success.executor&quot;: &quot;Coverage&quot;,
+    &quot;JUnit.ConsumerControllerTest.registerUser_Success.executor&quot;: &quot;Coverage&quot;,
+    &quot;JUnit.ConsumerServiceTest.executor&quot;: &quot;Coverage&quot;,
+    &quot;JUnit.ConsumerServiceTest.testDeleteById_UserNotFound.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ConsumerServiceTest.testFindById_UserExists.executor&quot;: &quot;Coverage&quot;,
+    &quot;JUnit.ConsumerServiceTest.testGetCurrentUser_UserNotFound.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ConsumerServiceTest.testUpdateUserDetails_Unauthorized.executor&quot;: &quot;Coverage&quot;,
+    &quot;JUnit.UserDetailsServiceImplTest.executor&quot;: &quot;Coverage&quot;,
+    &quot;Maven.authservice [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.authservice [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.wishlist-service [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/2E-commerace/Tdit_feature-wishlit-api (1)/Tdit-Application--feature-wishlit-api&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.3264368&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn clean" />
+      <command value="mvn clean install" />
+    </option>
+  </component>
+  <component name="RunManager" selected="Application.SearchServiceApplication">
+    <configuration name="AuthserviceApplication" type="Application" factoryName="Application" singleton="false" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.userservice.AuthserviceApplication" />
+      <module name="authservice" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.userservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RegisterServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.eurkaservice.RegisterService.RegisterServiceApplication" />
+      <module name="RegisterService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.eurkaservice.RegisterService.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SearchServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ElasticSearch.SearchService.SearchServiceApplication" />
+      <module name="SearchService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ElasticSearch.SearchService.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="WishListApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ecommerce.WishList.WishListApplication" />
+      <module name="wishlist-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ecommerce.WishList.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.AuthserviceApplication" />
+      <item itemvalue="Application.RegisterServiceApplication" />
+      <item itemvalue="Application.SearchServiceApplication" />
+      <item itemvalue="Application.WishListApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.SearchServiceApplication" />
+        <item itemvalue="Application.AuthserviceApplication" />
+        <item itemvalue="Application.RegisterServiceApplication" />
+        <item itemvalue="Application.WishListApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="747eb82a-6276-40c0-8120-3f185ed7410c" name="Changes" comment="" />
+      <created>1740827158266</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1740827158266</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/authservice$AdminControllerTest_deleteAll.ic" NAME="AdminControllerTest.deleteAll Coverage Results" MODIFIED="1741089805981" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.controller.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$UserDetailsServiceImplTest.ic" NAME="UserDetailsServiceImplTest Coverage Results" MODIFIED="1741093265874" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.service.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$ConsumerControllerTest_registerUser_Success.ic" NAME="ConsumerControllerTest.registerUser_Success Coverage Results" MODIFIED="1741080297043" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.controller.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$AdminControllerTest.ic" NAME="AdminControllerTest Coverage Results" MODIFIED="1741092578186" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.controller.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$AdminControllerTest_getUserById_WhenUserExists_ReturnsUser.ic" NAME="AdminControllerTest.getUserById_WhenUserExists_ReturnsUser Coverage Results" MODIFIED="1741240863522" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.controller.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$AuthserviceApplicationTests.ic" NAME="AuthserviceApplicationTests Coverage Results" MODIFIED="1741324943362" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$AuthControllerTest.ic" NAME="AuthControllerTest Coverage Results" MODIFIED="1741324505265" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.controller.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$ConsumerServiceTest_testDeleteById_UserNotFound.ic" NAME="ConsumerServiceTest.testDeleteById_UserNotFound Coverage Results" MODIFIED="1741091428023" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.service.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$ConsumerServiceTest.ic" NAME="ConsumerServiceTest Coverage Results" MODIFIED="1741092514083" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.service.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$ConsumerControllerTest_getCurrentUser_Success.ic" NAME="ConsumerControllerTest.getCurrentUser_Success Coverage Results" MODIFIED="1741070711810" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.controller.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$AuthControllerTest_logout.ic" NAME="AuthControllerTest.logout Coverage Results" MODIFIED="1741088352854" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.controller.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$ConsumerControllerTest.ic" NAME="ConsumerControllerTest Coverage Results" MODIFIED="1741324912263" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.controller.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$ConsumerServiceTest_testUpdateUserDetails_Unauthorized.ic" NAME="ConsumerServiceTest.testUpdateUserDetails_Unauthorized Coverage Results" MODIFIED="1741092281388" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.service.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/authservice$ConsumerServiceTest_testFindById_UserExists.ic" NAME="ConsumerServiceTest.testFindById_UserExists Coverage Results" MODIFIED="1741091191525" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.userservice.service.*</FILTER>
+    </SUITE>
+  </component>
+</project>
