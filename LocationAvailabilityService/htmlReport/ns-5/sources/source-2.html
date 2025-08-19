@@ -1,0 +1,165 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>Coverage Report > Seller</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope:     <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">com.tdit.model</a>
+</div>
+
+<h1>Coverage Summary for Class: Seller (com.tdit.model)</h1>
+
+<table class="coverageStats">
+
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+</tr>
+<tr>
+  <td class="name">Seller</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/4)
+  </span>
+</td>
+</tr>
+  <tr>
+    <td class="name">Seller$HibernateInstantiator$Yq4j2ZGG</td>
+  </tr>
+  <tr>
+    <td class="name">Seller$HibernateProxy$7PTkD2qF</td>
+  </tr>
+<tr>
+  <td class="name"><strong>Total</strong></td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/4)
+  </span>
+</td>
+</tr>
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package com.tdit.model;
+&nbsp;
+&nbsp;import java.util.Set;
+&nbsp;import com.fasterxml.jackson.annotation.JsonManagedReference;
+&nbsp;import jakarta.persistence.*;
+&nbsp;import jakarta.validation.constraints.NotBlank;
+&nbsp;import jakarta.validation.constraints.NotNull;
+&nbsp;import jakarta.validation.constraints.Size;
+&nbsp;import lombok.*;
+&nbsp;
+&nbsp;@Entity
+&nbsp;@Table(name = &quot;sellers&quot;)
+&nbsp;@Getter
+&nbsp;@Setter
+&nbsp;@NoArgsConstructor
+&nbsp;@AllArgsConstructor
+&nbsp;@ToString
+&nbsp;public class Seller {
+&nbsp;
+&nbsp;	@Id
+&nbsp;	@GeneratedValue(strategy = GenerationType.IDENTITY)
+&nbsp;	private Integer sellerId;
+&nbsp;
+&nbsp;	@NotBlank(message = &quot;Name cannot be empty or null&quot;)
+&nbsp;	@Size(max = 100, message = &quot;Name should not exceed 100 characters&quot;)
+&nbsp;	private String name;
+&nbsp;	@Size(max = 500, message = &quot;Description should not exceed 500 characters&quot;)
+&nbsp;	private String description;
+&nbsp;	@NotNull(message = &quot;Active status cannot be null&quot;)
+&nbsp;	private boolean isActive;
+&nbsp;	@NotNull(message = &quot;Verification status cannot be null&quot;)
+&nbsp;	private boolean isVerified;
+&nbsp;
+&nbsp;	@OneToMany(cascade = CascadeType.ALL, mappedBy = &quot;seller&quot;, fetch = FetchType.LAZY)
+&nbsp;	@JsonManagedReference
+&nbsp;	private Set&lt;Location&gt; availableLocations;
+&nbsp;
+&nbsp;	@OneToMany(mappedBy = &quot;seller&quot;, cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+&nbsp;	@JsonManagedReference
+&nbsp;	private Set&lt;Product&gt; productList;
+&nbsp;
+&nbsp;
+<b class="nc">&nbsp;	public Seller(int i, String name, String desc) {</b>
+<b class="nc">&nbsp;		this.sellerId=i;</b>
+<b class="nc">&nbsp;		this.name=name;</b>
+<b class="nc">&nbsp;		this.description=desc;</b>
+&nbsp;	}
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2025-03-07 13:00</div>
+</div>
+</body>
+</html>

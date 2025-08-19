@@ -1,0 +1,181 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>Coverage Report > SellerController</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope:     <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">com.tdit.controller</a>
+</div>
+
+<h1>Coverage Summary for Class: SellerController (com.tdit.controller)</h1>
+
+<table class="coverageStats">
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Class, %
+</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Branch, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+</tr>
+<tr>
+  <td class="name">SellerController</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (6/6)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    50%
+  </span>
+  <span class="absValue">
+    (2/4)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    82.4%
+  </span>
+  <span class="absValue">
+    (14/17)
+  </span>
+</td>
+</tr>
+
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package com.tdit.controller;
+&nbsp;
+&nbsp;import java.util.List;
+&nbsp;import java.util.Optional;
+&nbsp;
+&nbsp;import com.tdit.exceptionhandeling.SellerNotFoundException;
+&nbsp;import jakarta.validation.Valid;
+&nbsp;import lombok.extern.slf4j.Slf4j;
+&nbsp;import org.springframework.beans.factory.annotation.Autowired;
+&nbsp;import org.springframework.http.HttpStatus;
+&nbsp;import org.springframework.http.HttpStatusCode;
+&nbsp;import org.springframework.http.ResponseEntity;
+&nbsp;import org.springframework.web.bind.annotation.GetMapping;
+&nbsp;import org.springframework.web.bind.annotation.PathVariable;
+&nbsp;import org.springframework.web.bind.annotation.PostMapping;
+&nbsp;import org.springframework.web.bind.annotation.RequestBody;
+&nbsp;import org.springframework.web.bind.annotation.RequestMapping;
+&nbsp;import org.springframework.web.bind.annotation.RequestParam;
+&nbsp;import org.springframework.web.bind.annotation.RestController;
+&nbsp;
+&nbsp;import com.tdit.exceptionhandeling.ResourceNotFoundException;
+&nbsp;import com.tdit.SellerRepository.SellerRepo;
+&nbsp;import com.tdit.model.Seller;
+&nbsp;
+&nbsp;@RestController
+&nbsp;@RequestMapping(&quot;/seller&quot;)
+<b class="fc">&nbsp;@Slf4j</b>
+<b class="fc">&nbsp;public class SellerController {</b>
+&nbsp;	@Autowired
+&nbsp;	private SellerRepo sellerrepo;
+&nbsp;
+&nbsp;	@PostMapping(value = &quot;/add&quot;, consumes = &quot;application/json&quot;, produces = &quot;application/json&quot;)
+&nbsp;	public ResponseEntity&lt;?&gt; addSeller(@Valid @RequestBody Seller seller) {
+&nbsp;		try {
+<b class="pc">&nbsp;			if(seller ==null){</b>
+<b class="nc">&nbsp;				log.warn(&quot;Make sure seller can not be null&quot;);</b>
+<b class="nc">&nbsp;				throw new RuntimeException(&quot;Selller must have values..&quot;);</b>
+&nbsp;			}
+<b class="fc">&nbsp;			Seller savedSeller = sellerrepo.save(seller);</b>
+<b class="pc">&nbsp;			if(savedSeller!=null){</b>
+<b class="fc">&nbsp;				log.info(&quot;Seller is saved successfully in DB&quot;);</b>
+&nbsp;			}
+<b class="fc">&nbsp;			return new ResponseEntity&lt;&gt;(savedSeller, HttpStatus.CREATED); // Return saved entity</b>
+&nbsp;		} catch (Exception e) {
+<b class="nc">&nbsp;			return new ResponseEntity&lt;&gt;(&quot;Error: &quot; + e.getMessage(), HttpStatus.INTERNAL_SERVER_ERROR);</b>
+&nbsp;		}
+&nbsp;	}
+&nbsp;
+&nbsp;	@GetMapping(&quot;/{id}&quot;)
+&nbsp;	public ResponseEntity&lt;Seller&gt; getSellerById(@PathVariable(&quot;id&quot;) Integer id) {
+<b class="fc">&nbsp;		Optional&lt;Seller&gt; opt = Optional.of(</b>
+<b class="fc">&nbsp;				sellerrepo.findById(id).orElseThrow(() -&gt; {</b>
+<b class="fc">&nbsp;					log.error(&quot;Seller not found for ID: {}&quot;, id);</b>
+<b class="fc">&nbsp;					return new SellerNotFoundException(&quot;Seller is not available for given ID&quot;);</b>
+&nbsp;				})
+&nbsp;		);
+<b class="fc">&nbsp;		Seller seller = opt.get();</b>
+<b class="fc">&nbsp;        return new ResponseEntity&lt;Seller&gt;(seller, HttpStatus.ACCEPTED);</b>
+&nbsp;	}
+&nbsp;
+&nbsp;	@GetMapping(&quot;/&quot;)
+&nbsp;	public ResponseEntity&lt;List&lt;Seller&gt;&gt; getAllSellers(){
+<b class="fc">&nbsp;		return new ResponseEntity&lt;&gt;(sellerrepo.findAll(),HttpStatus.OK);</b>
+&nbsp;	}
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2025-03-07 13:00</div>
+</div>
+</body>
+</html>
