@@ -1,0 +1,47 @@
+server:
+  port: 9090
+spring:
+  application:
+    name: API-GATEWAY
+  main:
+    allow-bean-definition-overriding: true
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
+      routes:
+        - id: auth-service
+          uri: lb://AUTH-SERVICE
+          predicates:
+            - Path=/auth/**
+        - id: wishlist-service
+          uri: lb://WISHLIST-SERVICE
+          predicates:
+            - Path=/wishlist/**
+        - id: search-service
+          uri: lb://SEARCHSERVICE
+          predicates:
+            - Path=/search/**
+
+        - id: recommandation-service
+          uri: lb://RECOMMANDATION-SERVICE
+          predicates:
+            - Path=/api/recommandations/**
+        - id: location-service
+          uri: lb://LOCATION-AVAILABILITY-SERVICE
+          predicates:
+            - Path=/Serviceability/**
+
+
+    logging:
+      level:
+        org.springframework.cloud.gateway: DEBUG
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
